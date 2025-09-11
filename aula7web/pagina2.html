@@ -1,43 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>,bootstrap,javascript,jquery</title><!-- https://jqueryui.com/
-                                                    https://jquery-plugins.net/gliding-gallery-simple-image-slider-with-transitions
-                                                    https://jquery-plugins.net/tag/rain-->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Bootstrap - JavaScript - Jquery</title>
 
+    <!--css do bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!--icones do bootstrap-->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
 </head>
+
 <body>
-<div class="container">
-    <div class="row">
-        <div class="col-3">
-            <ul class="nav nav-pills flex-column">
-            <li class="nav-item"><a href="#"class="nav-link active">home <i class="bi bi-house-add"></i></a>
-                </li>
-                <li class="nav-item"><a href="#"class="nav-link">reserva <i class="bi bi-life-preserver"></i></a>
-                </li>
-                <li class="nav-item"><a href="#"class="nav-link">contato <i class="bi bi-person-lines-fill"></i></a>
-                </li>
+    <div class="container">
+        <div class="row">
+            <div class="col-3 col-lg-3 text-center">
+                <ul class="nav nav-pills flex-column">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active">
+                            Home <i class="bi bi-house-add"></i>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            Reserva <i class="bi bi-bookmark"></i>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="bi bi-calendar-date"></i>Contato <i class="bi bi-envelope"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div><!--fecha divisão a esquerda-->
+            <div class="col-9">
+                <div id="tela1">
+                    <h1>Bem vindos ao Bootstrap com JavaScript</h1>
+                    <spam>Sistema de Reservas</spam>
+                    <div id="alunos">
+                        <h3>alunos</h3>
+                        <ul>
+                            <li>Aluan</li>
+                            <li>Andre</li>
+                            <li>Douglas</li>
+                            <li>Gilmar</li>
+                            <li>lucas</li>
+                        </ul>
+                    </div><!--Fecha a Divisão Alunos-->
+                    <br/><br/>
+                    <i class="bi bi-plus-circle add" style="cursor: pointer;"></i>
+                    <i class="bi bi-plus-square minus" style="cursor: pointer;"></i>
+                    <p id="texto">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus maiores nostrum temporibus hic ex nesciunt beatae accusantium iusto totam commodi atque quibusdam, expedita dicta sed aperiam, ipsa dolor fugit sunt?
+                    </p>
 
+                </div><!--Fecha tela1-->
                 
+                <div id="reserva">
+                    <h2 class="border-bottom pb-2">RESERVA DE CLIENTE</h2>
+                    <form>
+                        <label for="dtinicio" class="form-label">inicio</label>
+                        <input type="text" id="dtinicio" class="form-control">
+                        <br/><br/>
+                        <label for="dtfim" class="form-label">fim</label>
+                        <input type="text" id="dtfim" class="form-control">
+                        <br/><br/>
+                    </form>
+                </div>
+            </div><!--fecha divisão col-9-->
+        </div><!-- fecha a linha-->
+    </div><!--fecha o container-->
+    
+    <!--jQuery-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 
-            </ul>
-        </div><!--fecha menu-->
-        <div class="col-9">
-            <!--conteudo do site-->
-        </div><!--fecha divisao direita-->
-    </div><!--fecha a linha-->
-</div>
-
-<!--jquery ui-->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/b"></script>
+    <!-- JQurey UI-->
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/smoothness/jquery-ui.css">
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
 
 
+    <!--js bootstrap-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
 
+        <script>
+            $(function () {
+                // Carrega a lógica javaScript para a página
+                var nome = 'simone';
+                console.log('pagina1 - jQuery ' + nome)
+                $("spam").css("color", "#F00");
+                $("#alunos").hide().fadeIn(3000);
+                $(".add").on('click',function(){
+                    $("#texto").css('font-size','+=2px')
 
- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+                });// fecha a função que aumenta o texto 
+    
+    
+            }); //Finalizo a função de carregamento
+    
+
+            $(function () {
+                // Carrega a lógica javaScript para a página
+                var nome = 'simone';
+                console.log('pagina1 - jQuery ' + nome)
+                $("spam").css("color", "#F00");
+                $("#alunos").hide().fadeIn(3000);
+                $(".minus").on('click',function(){
+                    $("#texto").css('font-size','-=2px')
+
+                });// fecha a função que aumenta o texto 
+    
+    
+            }); //Finalizo a função de carregamento
+
+        </script>
 </body>
+
 </html>
